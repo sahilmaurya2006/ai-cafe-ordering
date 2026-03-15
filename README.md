@@ -9,38 +9,22 @@
 
 
 </p>
-🚀 Overview
+📌 Overview
 
 An AI-powered conversational ordering system that allows customers to order food using natural language via chat interfaces like WhatsApp or web chat.
 
 The system acts as a virtual AI waiter capable of:
 
-understanding customer requests
+✔ Understanding customer requests
+✔ Suggesting menu items
+✔ Managing carts
+✔ Processing orders automatically
 
-suggesting menu items
+This project demonstrates how LLM-powered conversational systems can automate restaurant ordering workflows.
 
-managing carts
-
-placing orders automatically
-
-This project demonstrates how LLM-powered conversational interfaces can automate restaurant ordering workflows.
-
-🎬 Demo Workflow
-Customer scans QR Code
-        ↓
-WhatsApp / Chat Opens
-        ↓
-Customer types order
-        ↓
-AI understands request
-        ↓
-Items added to cart
-        ↓
-Order stored in database
-        ↓
-Kitchen receives order
-🧠 Key Features
-AI Conversational Ordering
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=120&section=header"/>
+🚀 Key Features
+🧠 AI Conversational Ordering
 
 Customers can place orders naturally.
 
@@ -48,7 +32,7 @@ Example:
 
 I want a cappuccino and a sandwich
 
-The AI converts this into structured order data.
+The AI converts this message into structured order data.
 
 Capabilities:
 
@@ -62,23 +46,20 @@ Order Structuring
 
 📋 Smart Menu Understanding
 
-The system reads from a menu dataset and intelligently processes user requests.
+The system reads from a menu dataset and intelligently processes requests.
 
 Features:
 
-Menu item recognition
-
-Alternative suggestions
-
-Item validation
-
-Intelligent recommendations
+✔ Menu item recognition
+✔ Alternative suggestions
+✔ Item validation
+✔ Intelligent recommendations
 
 🛒 Cart & Order Management
 
-The system maintains a dynamic cart during conversation.
+The system maintains a dynamic conversation cart.
 
-Supported operations:
+Supported actions:
 
 Add items
 
@@ -90,30 +71,7 @@ Confirm order
 
 Store orders in database
 
-📡 Backend API
-
-The backend handles the entire conversation pipeline:
-
-Message processing
-
-Order creation
-
-Session tracking
-
-Data persistence
-
-🔄 Session Management
-
-Each user interaction maintains a conversation session containing:
-
-Current cart
-
-Selected menu items
-
-Conversation context
-
-This enables multi-step conversational ordering.
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:22c55e&height=120&section=header"/>
 🏗 System Architecture
 Customer (WhatsApp / Chat UI)
             │
@@ -152,6 +110,7 @@ Render (Backend)
 
 Vercel (Frontend)
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=120&section=header"/>
 📂 Project Structure
 ai-cafe-ordering
 │
@@ -170,28 +129,22 @@ ai-cafe-ordering
 ├── package.json
 └── README.md
 ⚙️ Installation
-
-Clone the repository
-
+1️⃣ Clone Repository
 git clone https://github.com/sahilmaurya2006/ai-cafe-ordering.git
-
-Navigate to the project folder
-
+2️⃣ Navigate to Project
 cd ai-cafe-ordering
-
-Install dependencies
-
+3️⃣ Install Dependencies
 npm install
 🔑 Environment Variables
 
-Create a .env file
+Create .env file:
 
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 OPENAI_API_KEY=your_openai_api_key
 ▶️ Run the Project
 
-Start the server
+Start the server:
 
 node server.js
 
@@ -199,7 +152,7 @@ or
 
 npm start
 
-Server runs at
+Server runs at:
 
 http://localhost:5000
 📡 API Example
@@ -217,6 +170,7 @@ Response
 {
   "cart": ["Cappuccino", "Croissant"]
 }
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:22c55e&height=120&section=header"/>
 💡 Use Cases
 
 Smart cafés
@@ -225,15 +179,13 @@ AI restaurant ordering
 
 WhatsApp commerce
 
-Conversational kiosks
+Conversational ordering kiosks
 
 AI waiter systems
 
 🔮 Future Improvements
 
-Planned upgrades:
-
-Online payments (Stripe / Razorpay)
+Payment integration (Stripe / Razorpay)
 
 Restaurant admin dashboard
 
